@@ -278,6 +278,7 @@ Increasing focus on measuring resource consumption (tokens, time, API calls) alo
 *   **AI Agents That Matter:** [[paper]](https://arxiv.org/abs/2407.01502)
 *   **EC²-Bench (EC2-Bench)** (Empowering Edge Agents: A Systematic Analysis of Edge-Cloud Collaboration in LLM Agent Execution), arXiv 2026: Scores edge–cloud collaborative agents jointly on task performance, cloud cost, and privacy exposure over 128 executable digital-workspace tasks [[paper]](https://arxiv.org/abs/2610.17816) [[code]](https://github.com/OpenBMB/EC2-Bench)
 *   **More Methods, Better Agents? A Reality Check on Self-Distillation in Agentic Reinforcement Learning:** [[paper]](https://arxiv.org/abs/2610.19789) [[code]](https://github.com/aim-uofa/Self-Distillation-AgentRL)
+*   **Harnessing LLMs as Agents: What Does It Cost?** Counts model calls and data transfers between context and memory with the underlying model fixed. [[paper]](https://arxiv.org/abs/2610.02488)
 
 #### Scaling & Automating Evaluation
 Developing methods to reduce reliance on manual annotation and enable continuous, large-scale evaluation.
