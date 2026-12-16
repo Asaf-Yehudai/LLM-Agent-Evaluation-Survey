@@ -69,6 +69,7 @@ JARVIS or Ultron?**, arXiv 2025 [[paper]](https://arxiv.org/abs/2505.10924)
 *   **LLM Agents: A Survey**, Preprints.org 2026 [[paper]](https://www.preprints.org/manuscript/202608.0265/v1)
 *   **The Agent Loop: A Survey of Control Strategies, Skills, and Harnesses for LLM Agents**, SSRN 2026 [[paper]](https://ssrn.com/abstract=7186738)
 *   **Production-Oriented Evaluation and Testing of LLM-Based Agents: A Systematic Literature Review**, Information and Software Technology 2026 [[paper]](https://doi.org/10.1016/j.infsof.2026.108390)
+*   **What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification**, Research Square 2026 [[paper]](https://doi.org/10.21203/rs.3.rs-10060294/v1)
 
 ## :wrench: Agent Capabilities Evaluation (§2)
 
