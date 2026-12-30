@@ -138,6 +138,7 @@ JARVIS or Ultron?**, arXiv 2025 [[paper]](https://arxiv.org/abs/2505.10924)
 *   **A-Mem: Agentic Memory for LLM Agents**, arXiv 2025 [[paper]](https://arxiv.org/abs/2502.12110)
 *   **EmbodiedMemory-Bench: Benchmarking Embodied Memory for Long-Horizon Embodied Tasks**, arXiv 2026 [[paper]](https://arxiv.org/abs/2609.28236) [[code]](https://github.com/ZJU-OmniAI/Embodied-Omni/tree/main/embodied_memory)
 *   **CrossLearnBench: Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction**, arXiv 2026 [[paper]](https://arxiv.org/abs/2611.10439)
+*   **TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters**, arXiv 2026 [[paper]](https://arxiv.org/abs/2612.44286) [[code]](https://huggingface.co/sungguk/TickCUA-0.2M) [[data]](https://huggingface.co/datasets/sungguk/TickCUA-Boards)
 
 ## :dart: Application-Specific Agent Evaluation (§3)
 
@@ -210,6 +211,7 @@ JARVIS or Ultron?**, arXiv 2025 [[paper]](https://arxiv.org/abs/2505.10924)
 *   **LTM-Benchmark: Beyond Prompts: Dynamic Conversational Benchmarking of Large Language Models**:, arXiv 2024 [[paper]](https://arxiv.org/abs/2409.20222)
 *   **IntellAgent: A Multi-Agent Framework for Evaluating Conversational AI Systems**, arXiv 2025 [[paper]](https://arxiv.org/abs/2501.11067)
 *   **Asking for What Was Never Requested: Horizontal and Vertical Proactivity in Agents**, arXiv 2026 [[paper]](https://arxiv.org/abs/2609.37236)
+*   **AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?**, arXiv 2026 [[paper]](https://arxiv.org/abs/2612.30293) [[data]](https://huggingface.co/datasets/sungguk/aicc-bench)
 
 ## :earth_africa: Generalist Agents Evaluation (§4)
 *   **GAIA: A Benchmark for General AI Assistants**, arXiv 2023 [[paper]](https://arxiv.org/abs/2311.12983)
