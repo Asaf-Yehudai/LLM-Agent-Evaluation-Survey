@@ -277,6 +277,7 @@ Moving beyond coarse, end-to-end success metrics to more detailed, step-by-step 
 *   **Agentic CLEAR**: Automated multi-level error analysis of agent trajectories [[paper]](https://arxiv.org/abs/2605.22608)
 *   **TraceDance: An Automated System for Building Agent Behavior Benchmarks from Real-World Agent Deployment Traces**, arXiv 2026 (Constructs behavior-specific benchmarks from deployment traces and scores a model's next turn at recorded decision points without environment replay) [[paper]](https://arxiv.org/abs/2609.33295)
 *   **Precise Records, Unstable Meanings: Measurement Validity and Unsupported Claims Derived from AI Agent Telemetry**, Rolando Bosch, Zenodo preprint 2026 (Audits which claims about sessions, tasks, and behavior AI-agent telemetry can support) [[paper]](https://doi.org/10.5281/zenodo.21652317) [[worksheet]](https://github.com/hermes-labs-ai/precise-records-unstable-meanings/blob/e2b3502a0b9e345e4599114dfbf5767471be157b/supplementary/telemetry-to-claim-public-v1.0.0/operator-kit/CLAIM-WORKSHEET.md)
+*   **How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents**, Zihan Chen and Di Mu, arXiv 2026 (Audits 1,295 papers to distinguish relative task length from a shared quantitative threshold; proposes reporting task-required steps, observed effort, and limits separately) [[paper]](https://arxiv.org/abs/2612.43913)
 
 #### Cost and Efficiency Metrics
 Increasing focus on measuring resource consumption (tokens, time, API calls) alongside performance.
